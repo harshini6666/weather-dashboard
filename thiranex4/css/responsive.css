@@ -1,0 +1,40 @@
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .forecast-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 1rem 0.9rem 2rem;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-form {
+    border-radius: 18px;
+    flex-wrap: wrap;
+  }
+
+  .search-form input {
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+
+  .hero-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-meta,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
